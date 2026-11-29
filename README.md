@@ -43,3 +43,4 @@ The website is hosted using Amazon S3 Static Website Hosting.
 - Add more questions to each difficulty level.
 - Add user login functionality.
 - Store quiz results for future reference.
+Project Status: Completed
